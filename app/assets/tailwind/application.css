@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilizes;
+
+
+
+
+
+
+
+@layer components {
+    @font-face {
+        font-family: "Broken";
+        src: url("/fonts/Brokenn.otf");
+    }
+}
+
+@import 'actiontext.css';

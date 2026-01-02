@@ -1,0 +1,7 @@
+<%= link_to product do %>
+  <div id="<%= dom_id product %>">
+    <%= image_tag product.images.first, class: "w-full h-64 object-cover  rounded-lg" %>
+    <p class="text-lg text-gray-100"> <%= product.name %> </p>
+    < class="text-lg text-gray-100"><%= number_to_current product.price %> </ p>
+  </div>
+<% end %> 
